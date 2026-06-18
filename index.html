@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Weekends Layout</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f4f7f6; color: #333; padding: 20px; }
+        header { display: flex; justify-content: space-between; align-items: center; background: #2c3e50; color: white; padding: 15px 30px; border-radius: 8px; margin-bottom: 20px; }
+        .grid-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .card { position: relative; background: white; padding: 30px 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .badge { position: absolute; top: 10px; right: 10px; background: #e74c3c; color: white; padding: 4px 8px; font-size: 12px; border-radius: 4px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>Loop Forge Dashboard</h2>
+        <nav>Task 2: HTML & CSS</nav>
+    </header>
+    <main class="grid-container">
+        <section class="card"><span class="badge">New</span><h3>Module 1</h3><p style="margin-top: 10px;">Semantic HTML and Flexbox layout.</p></section>
+        <section class="card"><span class="badge">Active</span><h3>Module 2</h3><p style="margin-top: 10px;">CSS Grid implementation.</p></section>
+        <section class="card"><span class="badge">Pending</span><h3>Module 3</h3><p style="margin-top: 10px;">Box model and positioning.</p></section>
+    </main>
+</body>
+</html>
